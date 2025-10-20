@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".MainActivity"
+        android:background="@color/design_default_color_error">
+
+
+    <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:layout_editor_absoluteY="1dp"
+            tools:layout_editor_absoluteX="1dp"
+            android:gravity="center"
+            android:padding="24dp">
+
+
+        <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/textView"
+                android:layout_weight="1"
+                android:text="Chúc mừng ngày 20/10"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="40dp" />
+
+        <Button
+                android:text="Gửi lời chúc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:id="@+id/guiLoiChuc"
+                android:backgroundTint="#F06292"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="20dp" />
+        <Button
+                android:text="Xem thiệp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:id="@+id/xemThiep"
+                android:backgroundTint="#E91E63"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="20dp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

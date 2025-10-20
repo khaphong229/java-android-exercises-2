@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:id="@+id/main"
+        >
+
+
+    <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints=""
+            android:inputType="text"
+            android:ems="10"
+            android:id="@+id/nguoiNhan"
+            android:hint="Nhập tên người nhận"
+            android:layout_marginBottom="16dp"
+            />
+
+    <EditText
+            android:autofillHints=""
+            android:inputType="text"
+            android:ems="10"
+            android:id="@+id/loiChuc"
+            android:hint="Nhập lời chúc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:minLines="3"
+            android:gravity="top"
+            />
+
+    <Button
+            android:id="@+id/submit"
+            android:text="Gửi lời chúc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#E91E63"
+            android:textColor="#FFFFFF"
+            />
+</LinearLayout>
